@@ -5,6 +5,7 @@
 document.addEventListener('DOMContentLoaded', () => {
   initNavbar();
   initHeroCanvas();
+  initHeroCodeTabs();
   initCursorGlow();
   initMLSimulator();
   initProjectFilters();
@@ -716,6 +717,32 @@ function initRippleEffect() {
 
       el.appendChild(ripple);
       setTimeout(() => ripple.remove(), 650);
+    });
+  });
+}
+
+/* --------------------------------------------------------------------------
+   14. HERO CODE TABS — interactive tab switcher for pipeline visual window
+   -------------------------------------------------------------------------- */
+function initHeroCodeTabs() {
+  const container = document.getElementById('code-tabs');
+  if (!container) return;
+
+  const tabs = container.querySelectorAll('.code-tab');
+  const panels = document.querySelectorAll('.code-panel');
+
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      const targetTab = tab.dataset.tab;
+
+      tabs.forEach(t => t.classList.remove('active'));
+      panels.forEach(p => p.classList.remove('active'));
+
+      tab.classList.add('active');
+      const activePanel = document.getElementById(`tab-${targetTab}`);
+      if (activePanel) {
+        activePanel.classList.add('active');
+      }
     });
   });
 }
