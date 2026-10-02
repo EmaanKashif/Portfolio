@@ -439,17 +439,18 @@ function initTerminal() {
   function executeCommand(cmd) {
     switch (cmd) {
       case 'help':
-        appendLine('Available Commands:', 'text-emerald');
-        appendLine('&nbsp;&nbsp;<span class="text-cyan">bio</span> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Print Emaan\'s bio &amp; background');
-        appendLine('&nbsp;&nbsp;<span class="text-cyan">skills</span> &nbsp;&nbsp;&nbsp;- List core technical stack');
-        appendLine('&nbsp;&nbsp;<span class="text-cyan">projects</span> - Display selected project repositories');
-        appendLine('&nbsp;&nbsp;<span class="text-cyan">contact</span> &nbsp;&nbsp;- Output email &amp; social links');
-        appendLine('&nbsp;&nbsp;<span class="text-cyan">clear</span> &nbsp;&nbsp;&nbsp;&nbsp;- Clear terminal screen');
-        appendLine('&nbsp;&nbsp;<span class="text-cyan">exit</span> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Close CLI modal');
+        appendLine('Available Commands:', 'text-emerald'); 
+        appendLine('&nbsp;&nbsp;<span class="text-cyan">bio</span> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Print Emaan\'s bio &amp; background'); 
+        appendLine('&nbsp;&nbsp;<span class="text-cyan">skills</span> &nbsp;&nbsp;&nbsp;- List core technical stack'); 
+        appendLine('&nbsp;&nbsp;<span class="text-cyan">projects</span> - Display selected project repositories'); 
+        appendLine('&nbsp;&nbsp;<span class="text-cyan">experience</span> - View internship experience'); 
+        appendLine('&nbsp;&nbsp;<span class="text-cyan">contact</span> &nbsp;&nbsp;- Output email &amp; social links'); 
+        appendLine('&nbsp;&nbsp;<span class="text-cyan">clear</span> &nbsp;&nbsp;&nbsp;&nbsp;- Clear terminal screen'); 
+        appendLine('&nbsp;&nbsp;<span class="text-cyan">exit</span> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Close CLI modal'); 
         break;
 
       case 'bio':
-        appendLine('Emaan Kashif — Data Science Student at NFC-IEFR Faisalabad (6th Semester).');
+        appendLine('Emaan Kashif — Data Science Student at NFC-IEFR Faisalabad (7th Semester).');
         appendLine('Specialized in building end-to-end data pipelines, ML classification models, and web applications.');
         break;
 
@@ -460,13 +461,22 @@ function initTerminal() {
         appendLine('Web & Tools: FastAPI, Streamlit, Power BI, Git, Vercel');
         break;
 
+      case 'experience':
+        appendLine('Experience:', 'text-emerald');
+        appendLine('1. Data Science Intern — Clixade');
+        appendLine('   Worked on data preprocessing, analysis and machine learning workflows.');
+        appendLine('2. IT Intern — Ibrahim Fibres Limited');
+        appendLine('   Worked on the Intern Management Portal (Django + PostgreSQL), ERP, Oracle, software development and Data Centre operations.');
+        break;
+        
       case 'projects':
         appendLine('Selected Projects:', 'text-emerald');
         appendLine('1. Human vs AI Chess Predictor (FastAPI + Stockfish + ML)');
-        appendLine('2. Blood Donor Data Pipeline (SQL Schema Repair)');
-        appendLine('3. Punjab Agriculture Yield Analysis (Excel + Power BI)');
-        appendLine('4. Heart Disease Prediction (scikit-learn Random Forest)');
-        appendLine('5. Skin Disease Detector (Streamlit + CV)');
+        appendLine('2. Intern Management Portal (Django + PostgreSQL + WebSockets)');
+        appendLine('3. Blood Donor Data Pipeline (SQL Schema Repair)');
+        appendLine('4. Punjab Agriculture Yield Analysis (Excel + Power BI)');
+        appendLine('5. Heart Disease Prediction (scikit-learn Random Forest)');
+        appendLine('6. Skin Disease Detector (Streamlit + CV)');
         break;
 
       case 'contact':
