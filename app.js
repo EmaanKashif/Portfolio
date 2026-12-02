@@ -481,7 +481,7 @@ function initTerminal() {
 
       case 'contact':
         appendLine('Contact Info:', 'text-emerald');
-        appendLine('Email: emaankashif7965@gmail.com');
+        appendLine('Email: emaankashif75@gmail.com');
         appendLine('Phone: +92 301 4275057');
         appendLine('GitHub: https://github.com/EmaanKashif');
         appendLine('LinkedIn: https://linkedin.com/in/emaan-kashif-4397b225b');
@@ -511,7 +511,7 @@ function initContactForm() {
 
   if (copyBtn) {
     copyBtn.addEventListener('click', () => {
-      navigator.clipboard.writeText('emaankashif7965@gmail.com').then(() => {
+      navigator.clipboard.writeText('emaankashif75@gmail.com').then(() => {
         showToast('Email address copied to clipboard!');
         copyBtn.textContent = 'Copied!';
         copyBtn.classList.add('copied');
@@ -536,7 +536,7 @@ function initContactForm() {
       showToast('Opening email client with pre-filled message...');
 
       setTimeout(() => {
-        window.location.href = `mailto:emaankashif7965@gmail.com?subject=${subject}&body=${body}`;
+        window.location.href = `mailto:emaankashif75@gmail.com?subject=${subject}&body=${body}`;
       }, 600);
     });
   }
