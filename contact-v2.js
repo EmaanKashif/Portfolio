@@ -2,7 +2,8 @@
 
 // Change your email here only
 const CONTACT_EMAIL = 'emaankashif75@gmail.com';
-const WEB3FORM ='f9c978b6-31e4-40a3-a3a7-d0f41df5da18';
+// Paste the access key that Web3Forms emails you
+const WEB3FORMS_KEY = 'f9c978b6-31e4-40a3-a3a7-d0f41df5da18';
 
 document.addEventListener('DOMContentLoaded', () => {
   initNavbar();
@@ -402,7 +403,7 @@ function initTerminal() {
   }
 }
 
-/* 8. Contact form (sends through FormSubmit) */
+/* 8. Contact form (sends through Web3Forms) */
 function initContactForm() {
   const form = document.getElementById('contact-form');
   const copyBtn = document.getElementById('copy-email-btn');
@@ -439,19 +440,20 @@ function initContactForm() {
     showToast('Sending...');
 
     try {
-      const res = await fetch(`https://formsubmit.co/ajax/${CONTACT_EMAIL}`, {
+      const res = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
+          access_key: WEB3FORMS_KEY,
           name,
           email,
           message,
-          _subject: `Portfolio Inquiry from ${name}`
+          subject: `Portfolio Inquiry from ${name}`
         })
       });
       const data = await res.json();
-      if (!res.ok || String(data.success) !== 'true') {
-        throw new Error(data.message || 'Send failed');
+      if (!res.ok || !data.success) {
+        throw new Error(data.message || data.body?.message || 'Send failed');
       }
       showToast('Message sent!');
       form.reset();
