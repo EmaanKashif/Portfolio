@@ -2,6 +2,7 @@
 
 // Change your email here only
 const CONTACT_EMAIL = 'emaankashif75@gmail.com';
+const WEB3FORM ='f9c978b6-31e4-40a3-a3a7-d0f41df5da18';
 
 document.addEventListener('DOMContentLoaded', () => {
   initNavbar();
