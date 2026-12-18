@@ -355,7 +355,7 @@ function initTerminal() {
       case 'skills':
         printBlock('Technical Skills Stack:', [
           'Languages: Python, SQL (PostgreSQL/MySQL), JavaScript, HTML/CSS',
-          'ML & Math: scikit-learn, Random Forest, Feature Engineering, EDA, Pandas, NumPy',
+          'ML & Math: scikit-learn, PyTorch, Random Forest, Bayes & Calibration, Feature Engineering, EDA, Pandas, NumPy',
           'Web & Tools: FastAPI, Streamlit, Power BI, Git, Vercel'
         ]);
         break;
@@ -371,12 +371,13 @@ function initTerminal() {
 
       case 'projects':
         printBlock('Selected Projects:', [
-          '1. Human vs AI Chess Predictor (FastAPI + Stockfish + ML)',
-          '2. Intern Management Portal (Django + PostgreSQL + WebSockets)',
-          '3. Blood Donor Data Pipeline (SQL Schema Repair)',
-          '4. Punjab Agriculture Yield Analysis (Excel + Power BI)',
-          '5. Heart Disease Prediction (scikit-learn Random Forest)',
-          '6. Skin Disease Detector (Streamlit + CV)'
+          '1. VERITY: AI Image Authenticity Checker (React + FastAPI + Probability)',
+          '2. Human vs AI Chess Predictor (FastAPI + Stockfish + ML)',
+          '3. Intern Management Portal (Django + PostgreSQL + WebSockets)',
+          '4. Blood Donor Data Pipeline (SQL Schema Repair)',
+          '5. Punjab Agriculture Yield Analysis (Excel + Power BI)',
+          '6. Heart Disease Prediction (scikit-learn Random Forest)',
+          '7. Skin Disease Detector (Streamlit + CV)'
         ]);
         break;
 

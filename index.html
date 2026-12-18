@@ -434,7 +434,44 @@
 
       <div class="projects-grid">
 
-        <!-- Project 1: Featured Chess App -->
+        <!-- Project 1: VERITY -->
+        <div class="project-card tilt-card" data-category="ml web">
+          <div class="card-spotlight"></div>
+          <div class="card-top">
+            <span class="project-index">07</span>
+            <span class="project-badge">Probability &amp; Full-Stack ML</span>
+          </div>
+          <h3 class="project-title">VERITY: AI Image Authenticity Checker</h3>
+          <p class="project-desc">
+            Gives the chance an image is AI-generated instead of a flat yes or no, and says "can't tell" when it is
+            unsure. A pretrained detector's scores are calibrated with logistic regression (Platt scaling) and
+            updated with Bayes' rule, then tested on images from newer generators and Reddit.
+          </p>
+          <div class="project-tags">
+            <span class="tag">React</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">PyTorch</span>
+            <span class="tag">Bayes' Rule</span>
+            <span class="tag">Calibration</span>
+          </div>
+          <ul class="timeline-bullets" style="margin: 0 0 18px;">
+            <li>0.92 AUROC on new generators; weaker on Reddit-style images (0.69), and the site reports that openly</li>
+            <li>Calibration scored with Brier and ECE on separate calibration and test sets</li>
+          </ul>
+          <div class="card-bottom">
+            <span class="card-link" style="color: var(--text-dim);">Probability · Backend · Deployment</span>
+            <a href="https://emaankashif75--verity-web.us-east.modal.run" target="_blank" rel="noopener" class="card-link">
+              <span>Live Demo</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 2: Featured Chess App -->
         <div class="project-card featured tilt-card" data-category="ml web">
           <div class="card-spotlight"></div>
           <div class="card-top">
@@ -478,7 +515,7 @@
 </div>
 
 </div>
-        <!-- Project 6: Intern Management Portal -->
+        <!-- Project 3: Intern Management Portal -->
           <div class="project-card tilt-card" data-category="web">
             <div class="card-spotlight"></div>
             <div class="card-top">
